@@ -2,11 +2,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./Wklejone%202026-11-11%20o%2009.47.31-kopia.png">
-    <source media="(prefers-color-scheme: light)" srcset="./ElnaTech-light.png">
-    <img alt="ElnaTech" src="./ElnaTech-light.png" width="380">
+    <source media="(prefers-color-scheme: light)" srcset="./Wklejone%202026-12-14%20o%2013.18.19.png">
+    <img alt="ElnaTech" src="./Wklejone%202026-12-14%20o%2013.18.19.png" width="380">
   </picture>
-</p>
-<p align="center">
+</p><p align="center">
   <em>Technology with a personal touch.</em>
 </p>
 
