@@ -1,16 +1,51 @@
-## Hi there 👋
 
-<!--
-**Awedge1975/Awedge1975** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="./Wklejone%202026-11-11%20o%2009.47.31-kopia.png" width="380" alt="ElnaTech">
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <em>Technology with a personal touch.</em>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Welcome to my GitHub profile!
+
+Hi, I'm Adam, a technology enthusiast and aspiring indie game developer behind **ElnaTech**.
+
+I enjoy creating intuitive applications, exploring artificial intelligence and developing immersive digital experiences.
+
+## Current projects
+
+| Project | Description | Status |
+|---|---|---|
+| **SERENDIPITY** | Cinematic science fiction adventure game | In development |
+| **ElnaTech Subscriptions** | Subscription management | Developed |
+| **ElnaTech Medication Tracker** | Medication management and reminders | Developed |
+| **ElnaTech Music Library** | Personal music collection management | Developed |
+| **ElnaTech Budget** | Personal finance management | Developed |
+| **ElnaTech Cube Academy** | Interactive 3D cube learning platform | In development |
+
+## Technologies & interests
+
+- Godot & GDScript
+- Swift
+- Python
+- JavaScript
+- Artificial Intelligence
+- macOS
+- Git & GitHub
+
+## Beyond technology
+
+Progressive rock, electronic music, science fiction, Hi-Fi and speedcubing.
+
+---
+
+<p align="center">
+  <em>Creativity · Technology · Continuous learning</em>
+</p>
+
+<p align="center">
+  <strong>ElnaTech © 2026</strong>
+</p>
